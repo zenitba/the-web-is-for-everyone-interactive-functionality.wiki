@@ -24,14 +24,15 @@ Ik had de idee inplaats van notities maken reviews te maken dan kunnen gebruiker
 # Bouwen 👩🏾‍💻
 >"Je gaat een server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON. Installeer de Node ontwikkelomgeving en installeer de packages die je nodig hebt. Maak de files en folders aan die je nodig hebt op de Node server."
 
-Tijdens de bouwfase gaan we de ontwikkelomgeving inrichten (npm init, npm install express ejs dotenv en npm install) en we gaan bezig met progressive enhancement.
+Tijdens de bouwfase gaan we de ontwikkelomgeving inrichten (`npm init, npm install express ejs dotenv en npm install`) en we gaan bezig met progressive enhancement.
 
 # Integreren 🖊️
 
 >Mijn website staat live op Cyclic:
 
-https://glamorous-crow-uniform.cyclic.app
-Schermafbeelding 2023-03-15 om 14 24 38
+https://glamorous-crow-uniform.cyclic.app/
+
+<img width="476" alt="Schermafbeelding 2023-04-02 om 22 00 46" src="https://user-images.githubusercontent.com/112856019/229376113-75eba551-8164-492f-8fa8-7c18c2993a89.png">
 
 # Testen 🧪
 
