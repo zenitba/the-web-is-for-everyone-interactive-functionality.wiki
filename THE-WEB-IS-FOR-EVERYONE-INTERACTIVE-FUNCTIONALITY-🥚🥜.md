@@ -23,6 +23,8 @@ Uiteindelijk heb ik mijn schets niet gebouwd.
 
 Ik had de idee inplaats van notities maken reviews te maken dan kunnen gebruikers reviews schrijven, en dat heb ik ook uiteindelijk gemaakt.
 
+<img width="728" alt="Schermafbeelding 2023-04-05 om 22 13 57" src="https://user-images.githubusercontent.com/112856019/230199292-ac7a0198-be6a-42a3-a85f-2d6c6f2aceb9.png">
+
 <img width="406" alt="Schermafbeelding 2023-04-05 om 16 43 44" src="https://user-images.githubusercontent.com/112856019/230173970-9319fe1e-5752-4a0f-9931-d8d84d60f6e6.png">
 
 
