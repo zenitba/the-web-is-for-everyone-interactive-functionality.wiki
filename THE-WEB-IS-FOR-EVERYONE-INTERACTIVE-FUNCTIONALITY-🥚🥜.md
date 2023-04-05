@@ -6,8 +6,12 @@ Ontwerp en bouw voor een opdrachtgever een interactieve toepassing die voor iede
 **DOEL opdracht:**
 Je leert hoe je een interactieve functionalteit kan ontwerpen en maken met behulp van Progressive Enhancement zodat het voor iedereen toegankelijk is.
 
->Userstory #23 Als ouder wil ik een overzicht zien van alle voedingssupplement producten,  zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit.
+>Userstory #23 Als ouder wil ik een overzicht zien van alle voedingssupplement producten, zodat ik kan achterhalen of er een geschikt product voor mijn Vini Mini bij zit.
 
+In deze sprint gaan we gegevens toevoegen in de API doormiddel van een formulier gebruiken met method="post" om het te kunnen posten.
+De toegevoegde gegevens kan je daarna weergeven op je website.
+
+De API bevat notities data dat je kan je toepassen als je al in de vorige sprints voor de opdrachtgever agenda heb gemaakt het leek mij leuk omdat ik geen agenda heb gemaakt inplaats van notities te maken reviews te maken zodat je als gebruiker een review kan schrijven over Vini Mini.
 
 # Ontwerpen 🎨
 
@@ -19,12 +23,81 @@ Uiteindelijk heb ik mijn schets niet gebouwd.
 
 Ik had de idee inplaats van notities maken reviews te maken dan kunnen gebruikers reviews schrijven, en dat heb ik ook uiteindelijk gemaakt.
 
-<img width="507" alt="Schermafbeelding 2023-04-02 om 21 56 14" src="https://user-images.githubusercontent.com/112856019/229375932-c5ca9d9c-ca6d-4155-a218-12462cdbe55e.png">
+<img width="406" alt="Schermafbeelding 2023-04-05 om 16 43 44" src="https://user-images.githubusercontent.com/112856019/230173970-9319fe1e-5752-4a0f-9931-d8d84d60f6e6.png">
+
+
+**Control flow**
+Zo ziet de control flow van mijn website eruit.
 
 # Bouwen 👩🏾‍💻
 >"Je gaat een server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON. Installeer de Node ontwikkelomgeving en installeer de packages die je nodig hebt. Maak de files en folders aan die je nodig hebt op de Node server."
 
-Tijdens de bouwfase gaan we de ontwikkelomgeving inrichten (`npm init, npm install express ejs dotenv en npm install`) en we gaan bezig met progressive enhancement.
+Voor dit project heb ik gebruik gemaakt van node en express. Hiervoor heb ik met de terminal in Visual Studio Code een aantal commando's voor gebruikt voor het initialiseren npm init, installeren npm install en testen npm start. 
+
+Ik begon eerst met de Api te halen van Vini Mini en de notitie data.
+Ik heb een route gemaakt voor de categorie, producten en notities.
+
+```node
+// route categorie en notities
+server.get('/', (request, response) => {
+    let categoriesUrl = url + '/categories';
+    let productenUrl = url + '/producten';
+
+    fetchJson(categoriesUrl).then((data1) => {
+        const baseUrl = 'https://api.vinimini.fdnd.nl/api/v1/';
+        const pepijnId = 'notities?id=clemozv3c3eod0bunahh71sx7';
+        const url = `${baseUrl}${pepijnId}`;
+
+        fetchJson(url).then((data2) => {
+            response.render('index', { categories: data1.categories, notities: data2.notities });
+        });
+    });
+});
+```
+In mijn index.ejs heb ik een form gemaakt en doormiddel van methode=post kon ik posten en in de terminal kon ik zien of het posten goed ging.
+
+```ejs
+  <!--review form-->
+  <form class="form-notities" action="/" method="post">
+```
+
+**terminal post succes**
+<img width="531" alt="Schermafbeelding 2023-04-05 om 21 57 17" src="https://user-images.githubusercontent.com/112856019/230193495-a5f2d345-78e9-4b39-9b64-cf6b187c3310.png">
+
+**Comments Node.js (server-side)**
+
+```node
+// Link naar de api van vini mini
+const url = 'https://api.vinimini.fdnd.nl/api/v1';
+const data = await fetch(url)
+    .then((response) => response.json())
+    .catch((error) => error);
+``
+
+
+Onderaan de pagina in mijn JS bestand heb ik het de functie **postJson** gedefinieerd:
+
+```node
+
+export async function postJson(url, body) {
+    return await fetch(url, {
+        method: 'post',
+        body: JSON.stringify(body),
+        headers: { 'Content-Type': 'application/json' },
+    })
+        .then((response) => response.json())
+        .catch((error) => error);
+}
+```
+
+**Stringify** houdt in dat de data naar een string word omgezet. Fetch is een ingebouwde JavaScript functie. Met fetch kan je gegevens van een server ophalen en verzenden. Met fetch kan je http verzoeken doen.
+
+Ik heb een **.gitignore** toegevoegd zodat de map `.env `en `node_modules` niet mee worden gepusht.
+```node
+node_modules
+.env
+```
+Als laatste heb ik mijn website aangepast aan de huisstijl van Vini Mini ik blijf wel nog hun kleuren gebruiken ookal zijn ze niet toegankelijk maar zo kunnen de opdrachtgever nog wel de gebiste herkennen.
 
 # Integreren 🖊️
 
@@ -34,8 +107,10 @@ https://glamorous-crow-uniform.cyclic.app/
 
 <img width="476" alt="Schermafbeelding 2023-04-02 om 22 00 46" src="https://user-images.githubusercontent.com/112856019/229376113-75eba551-8164-492f-8fa8-7c18c2993a89.png">
 
+
 # Testen 🧪
 
 Ik heb een lighthouse test gedaan de resultaat was 93%. De kleuren van Vini Mini zijn niet accessibel daarom was de resultaat niet 100%.
+
 <img width="509" alt="Schermafbeelding 2023-04-02 om 21 50 59" src="https://user-images.githubusercontent.com/112856019/229375687-4cbbce2b-b694-4d42-b3ae-26ffd7472f13.png">
 
