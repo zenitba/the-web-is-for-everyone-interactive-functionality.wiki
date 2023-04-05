@@ -39,4 +39,3 @@ https://glamorous-crow-uniform.cyclic.app/
 Ik heb een lighthouse test gedaan de resultaat was 93%. De kleuren van Vini Mini zijn niet accessibel daarom was de resultaat niet 100%.
 <img width="509" alt="Schermafbeelding 2023-04-02 om 21 50 59" src="https://user-images.githubusercontent.com/112856019/229375687-4cbbce2b-b694-4d42-b3ae-26ffd7472f13.png">
 
-# 🗣️ Code Design review
