@@ -23,13 +23,19 @@ Uiteindelijk heb ik mijn schets niet gebouwd.
 
 Ik had de idee inplaats van notities maken reviews te maken dan kunnen gebruikers reviews schrijven, en dat heb ik ook uiteindelijk gemaakt.
 
-<img width="728" alt="Schermafbeelding 2023-04-05 om 22 13 57" src="https://user-images.githubusercontent.com/112856019/230199292-ac7a0198-be6a-42a3-a85f-2d6c6f2aceb9.png">
+<img width="558" alt="Schermafbeelding 2023-04-06 om 09 18 04" src="https://user-images.githubusercontent.com/112856019/230303127-e9c96db9-c95f-4023-9b29-ed92ebf51436.png">
 
-<img width="406" alt="Schermafbeelding 2023-04-05 om 16 43 44" src="https://user-images.githubusercontent.com/112856019/230173970-9319fe1e-5752-4a0f-9931-d8d84d60f6e6.png">
+
+
+<img width="528" alt="Schermafbeelding 2023-04-05 om 22 13 57" src="https://user-images.githubusercontent.com/112856019/230199292-ac7a0198-be6a-42a3-a85f-2d6c6f2aceb9.png">
+
 
 
 **Control flow**
+
 Zo ziet de control flow van mijn website eruit.
+
+<img width="767" alt="Schermafbeelding 2023-04-06 om 09 16 55" src="https://user-images.githubusercontent.com/112856019/230302879-832f88f0-594d-4b48-badb-fa683af876af.png">
 
 # Bouwen 👩🏾‍💻
 >"Je gaat een server-side website bouwen met Node/Express/EJS gebaseerd op een REST API met JSON. Installeer de Node ontwikkelomgeving en installeer de packages die je nodig hebt. Maak de files en folders aan die je nodig hebt op de Node server."
@@ -63,7 +69,8 @@ In mijn index.ejs heb ik een form gemaakt en doormiddel van methode=post kon ik 
   <form class="form-notities" action="/" method="post">
 ```
 
-**terminal post succes**
+**Terminal post succes**
+
 <img width="531" alt="Schermafbeelding 2023-04-05 om 21 57 17" src="https://user-images.githubusercontent.com/112856019/230193495-a5f2d345-78e9-4b39-9b64-cf6b187c3310.png">
 
 **Comments Node.js (server-side)**
@@ -116,3 +123,6 @@ Ik heb een lighthouse test gedaan de resultaat was 93%. De kleuren van Vini Mini
 
 <img width="509" alt="Schermafbeelding 2023-04-02 om 21 50 59" src="https://user-images.githubusercontent.com/112856019/229375687-4cbbce2b-b694-4d42-b3ae-26ffd7472f13.png">
 
+# Not Done⚙️
+* Ik heb geen JS toegepast omdat dat niet hoefde in wat ik wou maken maar voor Progressive Enhancement kon ik het wel toepassen en kijken of mijn website het nog doet als ik JS disable ging testen.
+* Mijn website is ook niet responsive.
