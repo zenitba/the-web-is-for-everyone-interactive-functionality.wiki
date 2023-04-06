@@ -123,6 +123,24 @@ Ik heb een lighthouse test gedaan de resultaat was 93%. De kleuren van Vini Mini
 
 <img width="509" alt="Schermafbeelding 2023-04-02 om 21 50 59" src="https://user-images.githubusercontent.com/112856019/229375687-4cbbce2b-b694-4d42-b3ae-26ffd7472f13.png">
 
+
+# Testing on devices⚙️👩🏽‍💻
+**laptop HP**
+Microsoft Edge Versie 111.0.1661.54 (Officiële build) (64-bits)🌐
+
+<img width="503" alt="Schermafbeelding 2023-04-06 om 16 10 04" src="https://user-images.githubusercontent.com/112856019/230403116-e9b8f13d-cbcc-44c2-9497-6e7e29b4e521.png">
+
+**Ipod touch**
+Safari🌐
+
+<img width="294" alt="Schermafbeelding 2023-04-06 om 16 12 24" src="https://user-images.githubusercontent.com/112856019/230403765-dce79b8f-e2a2-4ad3-9d04-688ebdc68d8b.png">
+
+**Huawei p20 lite**
+DuckDuckGo🌐
+
+<img width="289" alt="Schermafbeelding 2023-04-06 om 16 11 21" src="https://user-images.githubusercontent.com/112856019/230403426-91f7768c-e839-41df-9a50-d72c5b38ce97.png">
+
+
 # Not Done⚙️
 * Ik heb geen JS toegepast omdat dat niet hoefde in wat ik wou maken maar voor Progressive Enhancement kon ik het wel toepassen en kijken of mijn website het nog doet als ik JS disable ging testen.
 * Mijn website is ook niet responsive.
