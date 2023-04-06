@@ -106,7 +106,7 @@ Ik heb een **.gitignore** toegevoegd zodat de map `.env `en `node_modules` niet 
 node_modules
 .env
 ```
-Als laatste heb ik mijn website aangepast aan de huisstijl van Vini Mini ik blijf wel nog hun kleuren gebruiken ookal zijn ze niet toegankelijk maar zo kunnen de opdrachtgever nog wel de gebiste herkennen.
+Als laatste heb ik mijn website aangepast aan de huisstijl van Vini Mini ik blijf wel nog hun kleuren gebruiken ookal zijn ze niet toegankelijk maar zo kunnen de opdrachtgever nog wel de website herkennen.
 
 # Integreren 🖊️
 
