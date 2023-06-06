@@ -149,7 +149,7 @@ DuckDuckGo🌐
 
 ### PE toepassingen die ik kon maken:
 
-1. <noscript>-element is een html element dat wordt gebruikt om inhoud weer te geven die wordt weergegeven wanneer JavaScript is uitgeschakeld of niet wordt ondersteund in de browser van de gebruiker. 
+1. noscript element is een html element dat wordt gebruikt om inhoud weer te geven die wordt weergegeven wanneer JavaScript is uitgeschakeld of niet wordt ondersteund in de browser van de gebruiker. 
 Nadeel van <noscript> is dat het <noscript>-element geen interactieve functionaliteit kan bieden. Het wordt alleen gebruikt om alternatieve inhoud weer te geven voor situaties waarin JavaScript niet beschikbaar is.
 
 2. body.js-enabled kan je toepassen in de body om aan te geven of JavaScript is ingeschakeld. Hierdoor kun je verschillende stijlen toepassen op elementen binnen de body, afhankelijk van de aanwezigheid van de "js-enabled" class doormiddel van display: block en display:none.
