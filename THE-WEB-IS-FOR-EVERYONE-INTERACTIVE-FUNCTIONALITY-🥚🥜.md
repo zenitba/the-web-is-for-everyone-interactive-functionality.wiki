@@ -147,7 +147,7 @@ DuckDuckGo🌐
 
 * Ik heb geen JS toegepast omdat dat niet hoefde in wat ik wou maken maar voor Progressive Enhancement kon ik het wel toepassen en kijken of mijn website het nog doet als ik JS disable ging testen.
 
-PE toepassingen die ik kon maken:
+### PE toepassingen die ik kon maken:
 
 1. <noscript>-element is een html element dat wordt gebruikt om inhoud weer te geven die wordt weergegeven wanneer JavaScript is uitgeschakeld of niet wordt ondersteund in de browser van de gebruiker. 
 Nadeel van <noscript> is dat het <noscript>-element geen interactieve functionaliteit kan bieden. Het wordt alleen gebruikt om alternatieve inhoud weer te geven voor situaties waarin JavaScript niet beschikbaar is.
